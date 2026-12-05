@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Part 4_Regression/18 - رگرسیون چندجمله‌ای، بیش‌برازش و اعتبارسنجی متقابل.md",
-                "mode": "source",
+                "file": "Part 5_Classification/22 - درخت تصمیم.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "18 - رگرسیون چندجمله‌ای، بیش‌برازش و اعتبارسنجی متقابل"
+              "title": "22 - درخت تصمیم"
             }
           }
         ],
@@ -310,13 +310,22 @@
   },
   "active": "efb3529f50982590",
   "lastOpenFiles": [
+    "Part 5_Classification/21 - بیز ساده و رگرسیون لجستیک.md",
+    "Part 6_Clustering/پروژه 4- بخشبندی مشتریان یک عمده فروش.md",
+    "Claude outputs/پروژه 4- بخشبندی مشتریان یک عمدهفروش.md",
+    "Claude outputs/پروژه 2- پیشبینی مونوکسید کربن از حسگرهای ارزان.md",
+    "Part 5_Classification/پروژه 3- پیشبینی پاسخ مشتری به کمپین تلفنی بانک.md",
+    "Claude outputs/پروژه 3- پیشبینی پاسخ مشتری به کمپین تلفنی بانک.md",
+    "Part 4_Regression/پروژه 2- پیشبینی مونوکسید کربن از حسگرهای ارزان (1).md",
+    "Part 4_Regression/پروژه 2- پیشبینی مونوکسید کربن از حسگرهای ارزان.md",
+    "Part 5_Classification/22 - درخت تصمیم.md",
+    "Part 3_Data Preprocessing/پروژه 1- کیفیت هوای یک شهر.md",
+    "Part 5_Classification/20 - مبانی طبقه‌بندی و k-NN.md",
+    "Part 5_Classification/20 -  مبانی طبقه‌بندی و k-NN.md",
+    "Part 4_Regression/18 - رگرسیون چندجمله‌ای، بیش‌برازش و اعتبارسنجی متقابل.md",
     "Claude outputs/18 - رگرسیون چندجمله_ای، بیش_برازش و اعتبارسنجی متقابل.md",
     "Part 5_Classification/23 - روش‌های گروهی.md",
     "Part 5_Classification/24 -  ماشین بردار پشتیبان.md",
-    "Part 5_Classification/22 - درخت تصمیم.md",
-    "Part 5_Classification/21 - بیز ساده و رگرسیون لجستیک.md",
-    "Part 5_Classification/20 -  مبانی طبقه‌بندی و k-NN.md",
-    "Part 4_Regression/18 - رگرسیون چندجمله‌ای، بیش‌برازش و اعتبارسنجی متقابل.md",
     "img/students_knn.png",
     "Part 5_Classification/25 - ارزیابی مدل‌های طبقه‌بندی.md",
     "img/students_rule1.png",
@@ -347,15 +356,6 @@
     "Part 4_Regression/16 - مبانی یادگیری نظارت‌شده و رگرسیون خطی ساده.md",
     "Part 3_Data Preprocessing/۱۵ - طراحی آزمایش و Pipeline.md",
     "Part 2_EDA/9 - مطالعه موردی EDA.md",
-    "Untitled.md",
-    "Teaching Plan.md",
-    "README.md",
-    "Part 3_Data Preprocessing/پروژه 1- کیفیت هوای یک شهر.md",
-    "Excalidraw/Drawing 2026-10-26 09.50.07.excalidraw.md",
-    "2026-10-26.md",
-    "Untitled.canvas",
-    "Part 3_Data Preprocessing/۱۴- کاهش ابعاد.md",
-    "Part 3_Data Preprocessing/۱۵ - طراحی آزمایش و Pipeline (پیش‌نویس جدید).md",
-    "Part 3_Data Preprocessing/۱۰ - مدیریت داده گمشده.md"
+    "Untitled.canvas"
   ]
 }
