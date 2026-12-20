@@ -25,7 +25,7 @@
 | ۳ | [پیش‌پردازش داده (Data Preprocessing)](#part-3) | ۱۰ – ۱۵ |
 | ۴ | [یادگیری نظارت‌شده — رگرسیون (Regression)](#part-4) | ۱۶ – ۱۹ |
 | ۵ | [یادگیری نظارت‌شده — طبقه‌بندی (Classification)](#part-5) | ۲۰ – ۲۵ |
-| ۶ | [یادگیری بدون نظارت — خوشه‌بندی (Clustering)](#part-6) | ۲۶ – ۳۰ |
+| ۶ | [یادگیری بدون نظارت — خوشه‌بندی (Clustering)](#part-6) | ۲۶ – ۳۱ |
 
 ## ارزشیابی
 
@@ -135,17 +135,18 @@
 
 ## بخش ۶: یادگیری بدون نظارت — خوشه‌بندی (Clustering)
 
-مبانی خوشه‌بندی و k-Means، خوشه‌بندی سلسله‌مراتبی، روش‌های چگالی‌محور (DBSCAN) و مبتنی بر مدل (GMM)، ارزیابی و تفسیر خوشه‌ها، و جمع‌بندی درس.
+مبانی خوشه‌بندی و فاصله، k-Means و k-Medoids، خوشه‌بندی سلسله‌مراتبی تجمعی و تقسیمی، روش‌های چگالی‌محور (DBSCAN و HDBSCAN)، ارزیابی بیرونی و درونی و تفسیر خوشه‌ها، و جمع‌بندی درس.
 
 📁 پوشه: [Part 6_Clustering](Part%206_Clustering)
 
 | جلسه | عنوان | دانلود PDF |
 |:-:|--:|:-:|
 | ۲۶ | [مبانی خوشه‌بندی و k-Means](Part%206_Clustering/26%20-%20%D9%85%D8%A8%D8%A7%D9%86%DB%8C%20%D8%AE%D9%88%D8%B4%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%88%20k-Means.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-26.pdf) |
-| ۲۷ | [خوشه‌بندی سلسله‌مراتبی](Part%206_Clustering/27%20-%20%D8%AE%D9%88%D8%B4%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D8%B3%D9%84%D8%B3%D9%84%D9%87%E2%80%8C%D9%85%D8%B1%D8%A7%D8%AA%D8%A8%DB%8C.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-27.pdf) |
-| ۲۸ | [خوشه‌بندی چگالی‌محور و مبتنی بر مدل](Part%206_Clustering/28%20-%20%D8%AE%D9%88%D8%B4%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%DA%86%DA%AF%D8%A7%D9%84%DB%8C%E2%80%8C%D9%85%D8%AD%D9%88%D8%B1%20%D9%88%20%D9%85%D8%A8%D8%AA%D9%86%DB%8C%20%D8%A8%D8%B1%20%D9%85%D8%AF%D9%84.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-28.pdf) |
-| ۲۹ | [ارزیابی و تفسیر خوشه‌ها](Part%206_Clustering/29%20-%20%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%88%20%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%AE%D9%88%D8%B4%D9%87%E2%80%8C%D9%87%D8%A7.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-29.pdf) |
-| ۳۰ | [جمع‌بندی و ارائه پروژه‌ها](Part%206_Clustering/30%20-%20%D8%AC%D9%85%D8%B9%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%88%20%D8%A7%D8%B1%D8%A7%D8%A6%D9%87%20%D9%BE%D8%B1%D9%88%DA%98%D9%87%E2%80%8C%D9%87%D8%A7.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-30.pdf) |
+| ۲۷ | [الگوریتم k-Medoids](Part%206_Clustering/27%20-%20%D8%A7%D9%84%DA%AF%D9%88%D8%B1%DB%8C%D8%AA%D9%85%20k-Medoids.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-27.pdf) |
+| ۲۸ | [خوشه‌بندی سلسله‌مراتبی](Part%206_Clustering/28%20-%20%D8%AE%D9%88%D8%B4%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D8%B3%D9%84%D8%B3%D9%84%D9%87%E2%80%8C%D9%85%D8%B1%D8%A7%D8%AA%D8%A8%DB%8C.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-28.pdf) |
+| ۲۹ | [خوشه‌بندی چگالی‌محور](Part%206_Clustering/29%20-%20%D8%AE%D9%88%D8%B4%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%DA%86%DA%AF%D8%A7%D9%84%DB%8C%E2%80%8C%D9%85%D8%AD%D9%88%D8%B1.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-29.pdf) |
+| ۳۰ | [ارزیابی و تفسیر خوشه‌ها](Part%206_Clustering/30%20-%20%D8%A7%D8%B1%D8%B2%DB%8C%D8%A7%D8%A8%DB%8C%20%D9%88%20%D8%AA%D9%81%D8%B3%DB%8C%D8%B1%20%D8%AE%D9%88%D8%B4%D9%87%E2%80%8C%D9%87%D8%A7.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-30.pdf) |
+| ۳۱ | [جمع‌بندی و ارائه پروژه‌ها](Part%206_Clustering/31%20-%20%D8%AC%D9%85%D8%B9%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%88%20%D8%A7%D8%B1%D8%A7%D8%A6%D9%87%20%D9%BE%D8%B1%D9%88%DA%98%D9%87%E2%80%8C%D9%87%D8%A7.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-31.pdf) |
 
 ---
 

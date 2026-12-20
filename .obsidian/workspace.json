@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "efb3529f50982590",
+            "id": "07ec6c4e4cc91e62",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Part 5_Classification/22 - درخت تصمیم.md",
-                "mode": "preview",
+                "file": "Part 6_Clustering/27 - الگوریتم k-Medoids.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "22 - درخت تصمیم"
+              "title": "27 - الگوریتم k-Medoids"
             }
           }
         ],
@@ -81,7 +81,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "right": {
     "id": "bbe8e4798675a2d2",
@@ -287,9 +288,19 @@
               "icon": "lucide-ghost",
               "title": "persian-calendar"
             }
+          },
+          {
+            "id": "3932a07251b94689",
+            "type": "leaf",
+            "state": {
+              "type": "persian-calendar",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "persian-calendar"
+            }
           }
         ],
-        "currentTab": 16
+        "currentTab": 17
       }
     ],
     "direction": "horizontal",
@@ -298,6 +309,8 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-excalidraw-plugin:New drawing": false,
+      "jupyter-notebook:Create Jupyter Notebook": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -307,54 +320,54 @@
       "bases:Create new base": false
     }
   },
-  "active": "efb3529f50982590",
+  "active": "07ec6c4e4cc91e62",
   "lastOpenFiles": [
-    "Part 3_Data Preprocessing/۱۵ - طراحی آزمایش و Pipeline.md",
-    "Part 3_Data Preprocessing/۱۴- کاهش ابعاد.md",
-    "Part 5_Classification/22 - درخت تصمیم.md",
-    "Part 5_Classification/25 - ارزیابی مدل‌های طبقه‌بندی.md",
-    "Part 5_Classification/21 - بیز ساده و رگرسیون لجستیک.md",
-    "img/mpg_tree_depth3.png",
-    "img/regression_stump_plot_tree.png",
-    "img/titanic_tree_pruned.png",
-    "img/buys_computer_tree.png",
-    "img/tax_income_stump.png",
-    "img/tree_xor_horizon.png",
-    "img/tree_oblique_boundary.png",
-    "img/tree_axis_parallel_partition.png",
-    "img/regression_tree_stump.png",
-    "img/impurity_measures.png",
-    "Part 5_Classification/4-1 decision tree.pptx",
-    "Part 5_Classification/4-3 decision tree prune.pptx",
-    "Part 6_Clustering/پروژه 4- بخشبندی مشتریان یک عمده فروش.md",
-    "Claude outputs/پروژه 4- بخشبندی مشتریان یک عمدهفروش.md",
-    "Claude outputs/پروژه 2- پیشبینی مونوکسید کربن از حسگرهای ارزان.md",
-    "Part 5_Classification/پروژه 3- پیشبینی پاسخ مشتری به کمپین تلفنی بانک.md",
-    "Claude outputs/پروژه 3- پیشبینی پاسخ مشتری به کمپین تلفنی بانک.md",
-    "Part 4_Regression/پروژه 2- پیشبینی مونوکسید کربن از حسگرهای ارزان (1).md",
-    "Part 4_Regression/پروژه 2- پیشبینی مونوکسید کربن از حسگرهای ارزان.md",
-    "Part 3_Data Preprocessing/پروژه 1- کیفیت هوای یک شهر.md",
-    "Part 5_Classification/20 - مبانی طبقه‌بندی و k-NN.md",
-    "Part 5_Classification/20 -  مبانی طبقه‌بندی و k-NN.md",
-    "Part 4_Regression/18 - رگرسیون چندجمله‌ای، بیش‌برازش و اعتبارسنجی متقابل.md",
-    "Claude outputs/18 - رگرسیون چندجمله_ای، بیش_برازش و اعتبارسنجی متقابل.md",
-    "Part 5_Classification/23 - روش‌های گروهی.md",
-    "Part 5_Classification/24 -  ماشین بردار پشتیبان.md",
-    "Part 4_Regression/18 - بیش‌برازش و اعتبارسنجی متقابل.md",
-    "Part 4_Regression/17 - رگرسیون خطی چندگانه و ارزیابی.md",
-    "Part 4_Regression/19 - منظم‌سازی در رگرسیون.md",
-    "Claude outputs/mkdocs-1.yml",
-    "Claude outputs",
-    "Part 4_Regression/17 - رگرسیون چندگانه، هم‌خطی، رگرسیون غیرخطی و ارزیابی.md",
-    "Part 4_Regression/18 - کارگاه رگرسیون چندجمله‌ای، بیش‌برازش و اعتبارسنجی متقابل.ipynb",
-    "data/sms.tsv",
-    "data/online-retail-dataset.csv.gz",
-    "data/housing.csv",
-    "data/Telco-Customer-Churn.csv",
-    "data/README.md",
-    "data/Mall_Customers.csv",
+    "Part 6_Clustering/31 - جمع‌بندی و ارائه پروژه‌ها.md",
+    "Part 6_Clustering/30 - جمع‌بندی و ارائه پروژه‌ها.md",
+    "Part 6_Clustering/30 - کارگاه ارزیابی و تفسیر خوشه‌ها.ipynb",
+    "Part 6_Clustering/31 - کارگاه جمع‌بندی و مسیرهای ادامه.ipynb",
+    "Part 6_Clustering/30 - کارگاه جمع‌بندی و مسیرهای ادامه.ipynb",
+    "Part 6_Clustering/29 - کارگاه خوشه‌بندی چگالی‌محور.ipynb",
+    "Part 6_Clustering/28 - کارگاه خوشه‌بندی سلسله‌مراتبی.ipynb",
+    "Part 6_Clustering/29 - کارگاه ارزیابی و تفسیر خوشه‌ها.ipynb",
+    "Part 6_Clustering/29 - ارزیابی و تفسیر خوشه‌ها.md",
+    "Part 6_Clustering/28 - خوشه‌بندی سلسله‌مراتبی.md",
+    "Part 6_Clustering/28 - کارگاه خوشه‌بندی چگالی‌محور و مبتنی بر مدل.ipynb",
+    "Part 6_Clustering/27 - کارگاه الگوریتم k-Medoids.ipynb",
     "Part 6_Clustering/28 - خوشه‌بندی چگالی‌محور و مبتنی بر مدل.md",
-    "Part 4_Regression/16 - مبانی یادگیری نظارت‌شده و رگرسیون خطی ساده.md",
+    "Part 6_Clustering/27 - کارگاه خوشه‌بندی سلسله‌مراتبی.ipynb",
+    "Part 6_Clustering/27 - الگوریتم k-Medoids.md",
+    "Part 6_Clustering/26 - مبانی خوشه‌بندی و k-Means.md",
+    "Part 6_Clustering/27 - خوشه‌بندی سلسله‌مراتبی.md",
+    "Part 6_Clustering/30 - ارزیابی و تفسیر خوشه‌ها.md",
+    "Part 6_Clustering/29 - خوشه‌بندی چگالی‌محور.md",
+    "img/mall_cluster_heatmap.png",
+    "Part 6_Clustering/26 - کارگاه مبانی خوشه‌بندی و k-Means.ipynb",
+    "img/mall_cluster_age.png",
+    "Part 6_Clustering/26 - مبانی خوشه‌بندی و k-Means (Hussein Haghbin's conflicted copy 2026-10-13).md",
+    "Part 5_Classification/25 - ارزیابی مدل‌های طبقه‌بندی.md",
+    "img/mall_elbow.png",
+    "Part 5_Classification/پروژه 3- پیشبینی پاسخ مشتری به کمپین تلفنی بانک.md",
+    "Part 5_Classification/22 - درخت تصمیم.md",
+    "Part 5_Classification/20 - مبانی طبقه‌بندی و k-NN.md",
+    "Part 5_Classification/21 - بیز ساده و رگرسیون لجستیک.md",
+    "img/slide_single_link.png",
+    "img/slide_silhouette_plot.png",
+    "img/slide_median_example.png",
+    "img/slide_mahalanobis.png",
+    "img/slide_linkage_types.png",
+    "img/slide_kmedoids_result.png",
+    "img/slide_kmedoids_data.png",
+    "old/Part 6_Clustering/29 - ارزیابی و تفسیر خوشه‌ها.md",
+    "old/Part 6_Clustering/28 - خوشه‌بندی چگالی‌محور و مبتنی بر مدل.md",
+    "old/Part 6_Clustering/27 - خوشه‌بندی سلسله‌مراتبی.md",
+    "old/Part 6_Clustering/26 - مبانی خوشه‌بندی و k-Means.md",
+    "Part 5_Classification/24 -  ماشین بردار پشتیبان.md",
+    "Part 5_Classification/23 - روش‌های گروهی.md",
+    "Part 4_Regression/18 - رگرسیون چندجمله‌ای، بیش‌برازش و اعتبارسنجی متقابل.md",
+    "Claude outputs/راهنمای سبک جزوه‌ها.md",
+    "Untitled.md",
+    "Part 0_Introduction/۱ - مقدمه‌ای بر داده‌کاوی.md",
     "Untitled.canvas"
   ]
 }
