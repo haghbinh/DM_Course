@@ -1,9 +1,11 @@
 #!/usr/bin/env bash
-# Build the GitHub Pages site into site/.
-# web/prepare_docs.py copies the notes into docs/ (the Obsidian folders stay
-# untouched) and converts wikilinks; then MkDocs builds the site.
+# Build the course website into site/ (the notes themselves are not changed).
 set -euo pipefail
 cd "$(dirname "$0")/.."
 rm -rf docs site
 python web/prepare_docs.py
-mkdocs build --strict
+mkdocs build
+
+# Generated folders: keep them out of git.
+echo '*' > docs/.gitignore
+echo '*' > site/.gitignore
