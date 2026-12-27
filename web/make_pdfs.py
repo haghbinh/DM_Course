@@ -4,15 +4,14 @@ Run after `mkdocs build` (see web/build.sh and .github/workflows/pages.yml):
 
     python web/make_pdfs.py site
 
-For every session/project page in the nav (the notes in the Part folders) it
-writes site/pdf/session-NN.pdf (or project-N.pdf), and
-one combined file site/pdf/all-sessions.pdf (cover page + all sessions in nav
-order, with bookmarks and continuous page numbers). Pages are printed by
+For every session of course.parts() (web/course.py) it writes site/pdf/<name>.pdf,
+and one combined file with a cover page and all sessions, with bookmarks and
+continuous page numbers. Pages are printed by
 Chromium, so formulas (MathJax), callouts, images and diagrams look the same
 as on the website. Every page has a header with the course and instructor,
 the chapter and the session.
 
-Course details (title, instructor, university) live in web/course.py.
+The same file in the four course repositories; course details live in web/course.py.
 
 --offline DIR is only for testing without internet: it serves MathJax,
 mermaid and the Vazirmatn font from local copies in DIR.
@@ -30,16 +29,19 @@ from pathlib import Path
 from urllib.parse import quote
 
 import pikepdf
-from mkdocs.config import load_config
 from playwright.sync_api import sync_playwright
 
-from course import (BOOK, COURSE_SUBTITLE, COURSE_TITLE, INSTRUCTOR, SITE_URL,
-                    UNIVERSITY, is_session, pdf_name, split_label)
+import course
+from course import COURSE_TITLE
+from kit import INSTRUCTOR, ROOT, UNIVERSITY
 
-ALL_PDF = "all-sessions.pdf"
+ALL_PDF = course.ALL_PDF
+COURSE_SUBTITLE = "جزوه‌های درس"
+BOOK = getattr(course, "BOOK", "")  # optional line on the cover
+SITE_URL = course.SITE_URL
 COVER_HTML = "_cover.html"
 FONT_FILE = Path(__file__).parent / "fonts" / "Vazirmatn-Regular.woff2"
-LOGO_FILE = Path(__file__).parent.parent / "img" / "pgu_logo.png"
+LOGO_FILE = ROOT / course.LOGO
 MARGIN = {"top": "22mm", "bottom": "16mm", "left": "12mm", "right": "12mm"}
 COVER_MARGIN = {"top": "14mm", "bottom": "12mm", "left": "12mm", "right": "12mm"}  # no header
 
@@ -110,21 +112,14 @@ def header(chapter, session):
 
 # ---------------------------------------------------------------- site helpers
 
-def session_pages(config_file):
-    """[(part label, session label, 'Part 0_Introduction/...md'), ...] in nav order."""
-    cfg = load_config(config_file)
-    pages = []
+def session_pages():
+    """[(part label, session), ...] in course order, without drafts."""
+    return [(f"{p.label}: {p.title}", s)
+            for p in course.parts() for s in p.sessions if not s.draft]
 
-    def walk(items, section):
-        for item in items:
-            for label, value in item.items():
-                if isinstance(value, list):
-                    walk(value, label)
-                elif is_session(value):
-                    pages.append((section, label, value))
 
-    walk(cfg["nav"], "")
-    return pages
+def html_name(session):
+    return session.page[:-3] + ".html"
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -268,8 +263,10 @@ def stamp_page_numbers(pdf, first):
 # ---------------------------------------------------------------- combined PDF
 
 def write_cover(site_dir, entries):
-    """entries: [(label, topic, first page number)]. Uses the site's page shell."""
-    shell = (site_dir / "index.html").read_text(encoding="utf-8")
+    """entries: [(label, topic, first page number)]. Uses the shell of the first
+    session page, and is saved beside it so that relative links keep working."""
+    first = site_dir / html_name(session_pages()[0][1])
+    shell = first.read_text(encoding="utf-8")
     start = shell.index("<article")
     start = shell.index(">", start) + 1
     end = shell.rindex("</article>")
@@ -292,7 +289,7 @@ def write_cover(site_dir, entries):
         f'<p style="font-size:1.25em;margin:0">مدرس: <strong>{e(INSTRUCTOR)}</strong></p>'
         f'<p style="font-size:1.1em;margin:.2em 0 1em">{e(UNIVERSITY)}</p>'
         f'{book}'
-        '<table style="margin:0 auto;border-collapse:collapse;font-size:.78em;'
+        '<table style="margin:0 auto;border-collapse:collapse;font-size:.78em;line-height:1.5;'
         f'display:table;width:auto;border:none;box-shadow:none">{rows}</table>'
         f'<p style="margin-top:1em;color:#888;font-size:.85em">{e(SITE_URL)}</p>'
         "</div>"
@@ -301,7 +298,7 @@ def write_cover(site_dir, entries):
         ".md-main__inner,.md-content,.md-container{min-height:0!important;margin:0!important;"
         "padding-bottom:0!important}</style>"
     )
-    out = site_dir / COVER_HTML
+    out = first.with_name(COVER_HTML)
     out.write_text(shell[:start] + cover + shell[end:], encoding="utf-8")
     return out
 
@@ -363,14 +360,13 @@ def merge(cover_pdf, parts, out_path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("site_dir", nargs="?", default="site")
-    ap.add_argument("--config", default="mkdocs.yml")
     ap.add_argument("--offline", help="folder with local MathJax/mermaid/font (testing only)")
     args = ap.parse_args()
 
     site_dir = Path(args.site_dir)
     pdf_dir = site_dir / "pdf"
     pdf_dir.mkdir(exist_ok=True)
-    pages = session_pages(args.config)
+    pages = session_pages()
     tmp = Path(tempfile.mkdtemp(prefix="pdfparts-"))
 
     httpd, base = serve(site_dir)
@@ -384,16 +380,15 @@ def main():
                 page.route("**/*", offline_router(args.offline))
 
             parts = []
-            for i, (chapter, label, src) in enumerate(pages):
-                short, topic = split_label(label)
-                session = label
-                hdr = header(chapter, session)
-                prepare(page, base + quote(src.replace(".md", ".html")))
-                print_pdf(page, pdf_dir / pdf_name(src), hdr, FOOTER_NUMBERS)
+            for i, (chapter, s) in enumerate(pages):
+                hdr = header(chapter, s.label)
+                topic = s.title if s.number else s.title.partition(":")[2].strip()
+                prepare(page, base + quote(html_name(s)))
+                print_pdf(page, pdf_dir / s.pdf, hdr, FOOTER_NUMBERS)
                 part = tmp / f"part-{i:02d}.pdf"
                 print_pdf(page, part, hdr, FOOTER_EMPTY)
-                parts.append((session, topic, short, part))
-                print(f"{label}: pdf/{pdf_name(src)}")
+                parts.append((s.label, topic, s.short, part))
+                print(f"{s.label}: pdf/{s.pdf}")
 
             # the cover lists the page where each session starts
             sizes = []
@@ -408,7 +403,7 @@ def main():
                     entries.append((label, topic, start))
                     start += size
                 cover_html = write_cover(site_dir, entries)
-                prepare(page, base + quote(COVER_HTML))
+                prepare(page, base + quote(cover_html.relative_to(site_dir).as_posix()))
                 page.pdf(path=str(cover_pdf), format="A4", print_background=True,
                          margin=COVER_MARGIN, tagged=True)
                 n_pages = drop_blank_tail(cover_pdf)
