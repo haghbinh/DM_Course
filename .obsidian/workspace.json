@@ -11,14 +11,10 @@
             "id": "07ec6c4e4cc91e62",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Part 6_Clustering/27 - الگوریتم k-Medoids.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "27 - الگوریتم k-Medoids"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
             }
           }
         ],
@@ -81,8 +77,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "bbe8e4798675a2d2",
@@ -309,8 +304,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-excalidraw-plugin:New drawing": false,
-      "jupyter-notebook:Create Jupyter Notebook": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -322,6 +315,16 @@
   },
   "active": "07ec6c4e4cc91e62",
   "lastOpenFiles": [
+    "Part 6_Clustering/27 - الگوریتم k-Medoids.md",
+    "Part 6_Clustering/26 - مبانی خوشه‌بندی و k-Means.md",
+    "Part 2_EDA/9 - مطالعه موردی EDA.md",
+    "Part 2_EDA/8 - تحلیل دومتغیره و چندمتغیره.md",
+    "Part 0_Introduction/2 - فرایند CRISP-DM و محیط کار.md",
+    "Part 0_Introduction/۱ - مقدمه‌ای بر داده‌کاوی.md",
+    "Part 6_Clustering/27 - خوشه‌بندی سلسله‌مراتبی.md",
+    "Part 6_Clustering/28 - خوشه‌بندی سلسله‌مراتبی.md",
+    "Part 6_Clustering/26 - کارگاه مبانی خوشه‌بندی و k-Means.ipynb",
+    "Part 6_Clustering/26 - کارگاه مبانی خوشه‌بندی و k-Means Copy 1797780159977.ipynb",
     "Part 6_Clustering/31 - جمع‌بندی و ارائه پروژه‌ها.md",
     "Part 6_Clustering/30 - جمع‌بندی و ارائه پروژه‌ها.md",
     "Part 6_Clustering/30 - کارگاه ارزیابی و تفسیر خوشه‌ها.ipynb",
@@ -331,18 +334,12 @@
     "Part 6_Clustering/28 - کارگاه خوشه‌بندی سلسله‌مراتبی.ipynb",
     "Part 6_Clustering/29 - کارگاه ارزیابی و تفسیر خوشه‌ها.ipynb",
     "Part 6_Clustering/29 - ارزیابی و تفسیر خوشه‌ها.md",
-    "Part 6_Clustering/28 - خوشه‌بندی سلسله‌مراتبی.md",
     "Part 6_Clustering/28 - کارگاه خوشه‌بندی چگالی‌محور و مبتنی بر مدل.ipynb",
     "Part 6_Clustering/27 - کارگاه الگوریتم k-Medoids.ipynb",
     "Part 6_Clustering/28 - خوشه‌بندی چگالی‌محور و مبتنی بر مدل.md",
-    "Part 6_Clustering/27 - کارگاه خوشه‌بندی سلسله‌مراتبی.ipynb",
-    "Part 6_Clustering/27 - الگوریتم k-Medoids.md",
-    "Part 6_Clustering/26 - مبانی خوشه‌بندی و k-Means.md",
-    "Part 6_Clustering/27 - خوشه‌بندی سلسله‌مراتبی.md",
     "Part 6_Clustering/30 - ارزیابی و تفسیر خوشه‌ها.md",
     "Part 6_Clustering/29 - خوشه‌بندی چگالی‌محور.md",
     "img/mall_cluster_heatmap.png",
-    "Part 6_Clustering/26 - کارگاه مبانی خوشه‌بندی و k-Means.ipynb",
     "img/mall_cluster_age.png",
     "Part 6_Clustering/26 - مبانی خوشه‌بندی و k-Means (Hussein Haghbin's conflicted copy 2026-10-13).md",
     "Part 5_Classification/25 - ارزیابی مدل‌های طبقه‌بندی.md",
@@ -364,10 +361,6 @@
     "old/Part 6_Clustering/26 - مبانی خوشه‌بندی و k-Means.md",
     "Part 5_Classification/24 -  ماشین بردار پشتیبان.md",
     "Part 5_Classification/23 - روش‌های گروهی.md",
-    "Part 4_Regression/18 - رگرسیون چندجمله‌ای، بیش‌برازش و اعتبارسنجی متقابل.md",
-    "Claude outputs/راهنمای سبک جزوه‌ها.md",
-    "Untitled.md",
-    "Part 0_Introduction/۱ - مقدمه‌ای بر داده‌کاوی.md",
     "Untitled.canvas"
   ]
 }
