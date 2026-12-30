@@ -124,7 +124,7 @@
 
 | جلسه | عنوان | دانلود PDF |
 |:-:|--:|:-:|
-| ۲۰ | [مبانی طبقه‌بندی و k-NN](Part%205_Classification/20%20-%20%20%D9%85%D8%A8%D8%A7%D9%86%DB%8C%20%D8%B7%D8%A8%D9%82%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%88%20k-NN.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-20.pdf) |
+| ۲۰ | [مبانی طبقه‌بندی و k-NN](Part%205_Classification/20%20-%20%D9%85%D8%A8%D8%A7%D9%86%DB%8C%20%D8%B7%D8%A8%D9%82%D9%87%E2%80%8C%D8%A8%D9%86%D8%AF%DB%8C%20%D9%88%20k-NN.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-20.pdf) |
 | ۲۱ | [بیز ساده و رگرسیون لجستیک](Part%205_Classification/21%20-%20%D8%A8%DB%8C%D8%B2%20%D8%B3%D8%A7%D8%AF%D9%87%20%D9%88%20%D8%B1%DA%AF%D8%B1%D8%B3%DB%8C%D9%88%D9%86%20%D9%84%D8%AC%D8%B3%D8%AA%DB%8C%DA%A9.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-21.pdf) |
 | ۲۲ | [درخت تصمیم](Part%205_Classification/22%20-%20%D8%AF%D8%B1%D8%AE%D8%AA%20%D8%AA%D8%B5%D9%85%DB%8C%D9%85.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-22.pdf) |
 | ۲۳ | [روش‌های گروهی](Part%205_Classification/23%20-%20%D8%B1%D9%88%D8%B4%E2%80%8C%D9%87%D8%A7%DB%8C%20%DA%AF%D8%B1%D9%88%D9%87%DB%8C.md) | [PDF](https://haghbinh.github.io/DM_Course/pdf/session-23.pdf) |
